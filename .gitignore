@@ -1,0 +1,27 @@
+## Build outputs
+[Bb]in/
+[Oo]bj/
+dist/
+publish/
+artifacts/
+
+## Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+## Packages & logs
+*.nupkg
+*.snupkg
+*.log
+TestResults/
+
+## OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
